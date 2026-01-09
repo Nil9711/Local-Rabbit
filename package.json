@@ -1,0 +1,17 @@
+{
+  "name": "local-rabbit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "fetch": "./fetch-queues-and-databases.sh",
+    "infra:up": "docker compose up -d",
+    "infra:down": "docker compose down",
+    "infra:reset": "docker compose down && rm -rf rabbitmq-data mongo-data"
+  },
+  "keywords": [
+    "nilz"
+  ],
+  "author": "nil",
+  "license": "ISC"
+}

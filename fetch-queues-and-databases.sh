@@ -2,9 +2,10 @@
 
 RABBIT_USER="zzz"
 RABBIT_PASS="zzz"
+RABBIT_HOST="some-rabbit-host"
 
 curl -k -u $RABBIT_USER:$RABBIT_PASS \
-https://radark-queue-test.ke-la.private:15671/api/definitions \
+https://$RABBIT_HOST:15671/api/definitions \
 -o definitions.json
 
 cat definitions.json | jq '
